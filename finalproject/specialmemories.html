@@ -1,23 +1,193 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rajini's web page</title>
+    <title>Contact Me</title>
     <link rel="stylesheet" href="homepage.css">
 </head>
+
 <body>
-    <header><h1>My Mission Journey</h1></header>
-    <nav><a href="places.html">places</a>
-    <a href="service.html">service</a></nav>
-    <a href="food.html">food</a>
-    <a href="culture.html">culture</a>
-    <a href="specialmemories.html">specialmemories</a>
-    <main><h2>India New delhi Mission</h2>
-    <h3>it's all about my mission experience</h3>
-    <p></p>
+
+    <header>
+        <h1>Contact Me</h1>
+    </header>
+
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="places.html">Places</a>
+        <a href="service.html">Service</a>
+        <a href="food.html">Food</a>
+        <a href="culture.html">Culture</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <main>
+
+        <h2>My India New Delhi Mission</h2>
+
+        <h3>Share Your Thoughts About My Mission Journey</h3>
+
+        <p>
+        Thank you for visiting my website! I hope you enjoyed
+        learning about my missionary journey in India.
+        I would love to hear your thoughts and experiences.
+        Please fill out the form below.
+        </p>
+
+        <div id="message"></div>
+
+        <form action="#" method="get" id="myform">
+
+            <fieldset>
+
+                <legend>Visitor Contact Form</legend>
+
+                <div class="india">
+                    <label for="firstname">First Name:</label>
+                    <input type="text" name="firstname" id="firstname"
+                    placeholder="Enter your first name" required>
+                </div>
+
+                <div class="india">
+                    <label for="lastname">Last Name:</label>
+                    <input type="text" name="lastname" id="lastname"
+                    placeholder="Enter your last name" required>
+                </div>
+
+                <div class="india">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email"
+                    placeholder="yourmail@gmail.com" required>
+                </div>
+
+                <div class="india">
+                    <label for="age">Age:</label>
+                    <input type="number" name="age" id="age"
+                    min="1" max="120">
+                </div>
+
+                <div class="india">
+                    <label for="country">Country:</label>
+                    <select name="country" id="country">
+                        <option value="">Select your country</option>
+                        <option value="USA">United States</option>
+                        <option value="India">India</option>
+                        <option value="UK">United Kingdom</option>
+                        <option value="Australia">Australia</option>
+                        <option value="Canada">Canada</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="pakistan">
+
+                    <div class="form">
+                        Have you ever visited India?
+                    </div>
+
+                    <label>
+                        <input type="radio" name="visited" value="Yes">
+                        Yes
+                    </label>
+
+                    <label>
+                        <input type="radio" name="visited" value="No">
+                        No
+                    </label>
+
+                </div>
+
+                <div class="pakistan">
+
+                    <div class="form">
+                        What interests you most about India?
+                    </div>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="Places">
+                        Places
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="Food">
+                        Food
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="Culture">
+                        Culture
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="People">
+                        People
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interest" value="Mission">
+                        Missionary Experience
+                    </label>
+
+                </div>
+
+                <div class="india">
+                    <label for="favorite">
+                        What is your favorite part of my website?
+                    </label>
+
+                    <select name="favorite" id="favorite">
+                        <option value="">Select</option>
+                        <option value="Places">Places</option>
+                        <option value="Service">Missionary Service</option>
+                        <option value="Food">Food</option>
+                        <option value="Culture">Culture</option>
+                        <option value="Memories">Special Memories</option>
+                    </select>
+                </div>
+
+                <div class="india">
+                    <label for="comment">
+                        Share your thoughts about my website:
+                    </label>
+
+                    <textarea name="comment" id="comment"
+                    rows="5"
+                    placeholder="Write your experience here..."></textarea>
+                </div>
+
+                <h4>Terms and Conditions</h4>
+
+                <p>
+                Your feedback is appreciated. Please make sure
+                the information you provide is accurate.
+                </p>
+
+                <div class="pakistan">
+
+                    <label>
+                        <input type="checkbox" name="agree"
+                        id="agree" required>
+                        I agree to submit my feedback.
+                    </label>
+
+                </div>
+
+                <div class="india">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Clear">
+                </div>
+
+            </fieldset>
+
+        </form>
+
     </main>
-    <footer></footer>
-    
+
+    <footer>
+        &copy; Prabhuraj Rajini - My Mission Journey
+    </footer>
+
 </body>
 </html>

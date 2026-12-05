@@ -1,3 +1,510 @@
-img {
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url(background.jpg);
+    background-repeat: repeat, no-repeat;
+    background-position: center, top right;
+    background-attachment: fixed;
+    background-size: auto, 120px;
+    margin: 10px;
+}
+
+header h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    border: thin solid black;
+    border-radius: 5px;
+    box-shadow: 5px 5px black;
+    background-color: rgb(172, 201, 183);
+    text-align: center;
+    padding: 20px;
+    margin: 10px;
+}
+
+nav {
+    background-color: rgb(17, 59, 45);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    border: thin solid black;
+    box-shadow: 5px 5px black;
+    border-radius: 5px;
+    gap: 10px;
+    padding: 10px;
+
+}
+
+nav a {
+    display: block;
+    padding: 8px;
+    color: rgb(221, 215, 228);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: white;
+    background-color: darkslategrey;
+}
+
+nav a.active {
+    background-color: #2dc485;
+    color: white;
+}
+
+
+main h2 {
+    text-align: center;
+    color: #283a2f;
+}
+
+main h3 {
+    font-size: 16pt;
+    text-align: center;
+}
+
+main h4 {
+    color: #283a2f;
+    font-size: 18px;
+}
+
+
+.content {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.sidebar {
+    width: 250px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.sidebar img {
+    width: 100%;
+    display: block;
+}
+
+.text {
+    margin: 5px;
+    flex: 1;
+    font-size: 14pt;
+}
+
+.list {
+    list-style-image: url("star.jpg");
+    margin-left: 40px;
+    line-height: 1.8;
+}
+
+.page2 {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.page2 figure {
+    margin: 10px;
+    text-align: center;
+}
+
+.page2 img {
     width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: thin solid black;
+    box-shadow: 5px 5px rgb(53, 53, 97);
+}
+
+#food {
+    background-image: url(background.jpg);
+}
+
+#food header h1 {
+    background-color: rgb(95, 150, 116);
+}
+
+.parent {
+    display: flex;
+    padding: 5px;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+aside {
+    width: 25%;
+    background-color: #e8d5c4;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+.parent main {
+    width: 75%;
+    padding: 0;
+}
+
+.child {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card {
+    border: thin solid black;
+    box-shadow: 5px 5px black;
+    flex: 1 1 40%;
+    margin: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #283a2f;
+}
+
+.card p {
+    padding: 10px;
+    line-height: 1.5;
+}
+
+
+.festival {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+    margin: 0;
+    padding: 10px;
+    align-items: flex-start;
+}
+
+.festival .sidebar {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.festival .sidebar figure {
+    background-color: white;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.festival .sidebar img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.culturetext {
+    flex: 1;
+    line-height: 1.7;
+    padding: 15px;
+    background-color: white;
+}
+
+.caption {
+    font-size: 18pt;
+    padding: 10px;
+}
+
+.table {
+    border: thin solid #D8CCB8;
+    border-collapse: collapse;
+    caption-side: top;
+    margin: 20px auto;
+    width: 100%;
+    background-color: #FDF9EF;
+}
+
+.table th,
+.table td {
+    border: 2px solid #D8CCB8;
+    padding: 10px;
+    text-align: center;
+}
+
+.table thead tr {
+    background-color: #2E5F56;
+    color: white;
+}
+
+.table tfoot tr {
+    background-color: #1b1c25;
+    color: white;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #FBF2E6;
+}
+
+.table tbody tr:nth-child(odd) {
+    background-color: #F6E9D7;
+}
+
+.num {
+    vertical-align: middle;
+}
+
+.video {
+    border: thin solid black;
+    width: 100%;
+    max-width: 560px;
+    height: 315px;
+    display: block;
+    margin: 20px auto;
+}
+
+.tour {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.tour figure {
+    flex: 1 1 35%;
+    width: 35%;
+    margin: 10px;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+}
+
+.tour img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.tour p {
+    flex: 1 1 45%;
+    line-height: 1.7;
+    padding: 10px;
+}
+
+figcaption {
+    text-align: center;
+    padding: 8px;
+    font-weight: bold;
+}
+
+
+form {
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+.india {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 20px 0;
+    gap: 10px;
+}
+
+.india label {
+    text-align: right;
+    width: 150px;
+}
+
+.pakistan {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px;
+    accent-color: #007bff;
+}
+
+.pakistan label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+fieldset {
+    background-color: #e2e9e7;
+    border: thin solid black;
+    border-radius: 5px;
+    box-shadow: 5px 5px black;
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+legend {
+    border: thin solid rgb(112, 113, 158);
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgb(195, 193, 175);
+}
+
+.india input,
+.india select,
+.india textarea {
+    flex: 1;
+    min-width: 0;
+    background-color: rgb(85, 169, 175);
+    padding: 10px;
+    border: thin solid black;
+    box-shadow: 3px 3px black;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.india input:focus,
+.india select:focus,
+.india textarea:focus {
+    background-color: white;
+}
+
+.india input[type='submit'],
+.india input[type='reset'] {
+    background-color: rgb(85, 133, 165);
+    padding: 15px;
+    border-radius: 5px;
+    border: thin solid rgb(15, 15, 16);
+    cursor: pointer;
+    color: white;
+}
+
+.india input[type='submit']:hover,
+.india input[type='reset']:hover {
+    background-color: #283a2f;
+}
+
+footer {
+    background-color: rgb(92, 171, 177);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border: thin solid black;
+    border-radius: 5px;
+    box-shadow: 5px 5px black;
+    margin-top: 25px;
+}
+
+
+
+
+@media only screen and (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar img {
+        width: 100%;
+    }
+
+    .text {
+        width: 100%;
+    }
+
+    .page2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .page2 img {
+        width: 90%;
+        height: auto;
+        max-width: 320px;
+        display: block;
+    }
+
+    .parent {
+        flex-direction: column;
+    }
+
+    aside,
+    .parent main {
+        width: 100%;
+    }
+
+    .child {
+        padding: 5px;
+    }
+
+    .card {
+        flex: 1 1 100%;
+    }
+
+    .festival {
+        flex-direction: column;
+    }
+
+    .festival .sidebar,
+    .festival .culturetext {
+        width: 100%;
+    }
+
+    .table {
+        width: 100%;
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .table th,
+    .table td {
+        padding: 4px;
+    }
+
+    .tour {
+        flex-direction: column;
+    }
+
+    .tour figure,
+    .tour p {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .video {
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    fieldset {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .india,
+    .pakistan {
+        flex-direction: column;
+    }
+
+    .india label {
+        text-align: left;
+        width: 100%;
+    }
+
+    .india input[type='submit'],
+    .india input[type='reset'] {
+        width: 100%;
+        padding: 15px;
+        font-size: 18px;
+    }
+
 }
